@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sudoku + Chat</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <main class="board">
+      <h1>Sudoku</h1>
+      <div id="sudoku" class="grid" aria-label="9 by 9 Sudoku grid" role="grid"></div>
+      <div class="board-actions">
+        <button id="clearBtn">Clear</button>
+        <button id="sampleBtn">Fill Sample</button>
+      </div>
+    </main>
+    <aside class="chat">
+      <h2>Chat</h2>
+      <div id="chatHistory" class="chat-history" aria-live="polite"></div>
+      <form id="chatForm" class="chat-input" autocomplete="off">
+        <input id="chatText" type="text" placeholder="Type a message..." aria-label="Chat message" />
+        <button type="submit">Send</button>
+      </form>
+    </aside>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
